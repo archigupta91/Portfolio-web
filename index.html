@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArchiGupta | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+
+    header { padding: 70px 20px; text-align: center; background: linear-gradient(135deg, #1e293b, #020617); }
+    header h1 { font-size: 3.2rem; font-weight: 700; }
+    header p { margin-top: 12px; font-size: 1.2rem; color: #94a3b8; }
+
+    section { max-width: 1100px; margin: auto; padding: 70px 20px; }
+    h2 { font-size: 2.1rem; margin-bottom: 35px; border-left: 5px solid #38bdf8; padding-left: 15px; }
+  
+    .card {
+      background: #020617;
+      padding: 28px;
+      border-radius: 18px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.45);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.01);
+      box-shadow: 0 25px 55px rgba(56,189,248,0.25);
+    }
+
+    .skills span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #1e293b;
+      padding: 10px 18px;
+      margin: 8px;
+      border-radius: 25px;
+      font-size: 0.95rem;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .skills span:hover {
+      background: #38bdf8;
+      color: #020617;
+      transform: translateY(-3px);
+    }
+
+    img {
+      border-radius: 14px;
+      margin-top: 15px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    a:hover { color: #7dd3fc; }
+
+    footer { text-align: center; padding: 45px 20px; background: #020617; }
+
+    footer a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 12px;
+      font-weight: 500;
+    }
+
+    footer p { margin-top: 18px; color: #94a3b8; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="archi.jpeg" alt="Archi Gupta" style="width:160px;height:160px;border-radius:50%;border:4px solid #38bdf8;box-shadow:0 15px 35px rgba(56,189,248,0.35);margin-bottom:20px;object-fit:cover;" />
+  <h1>Archi Gupta</h1>
+  <p>B.Tech Electronics and Communication Student | Aspiring Software Developer | </p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>I am a second-year B.Tech student in Electronics and Communication Engineering at Banasthali Vidyapith with a strong interest in core electronics and problem-solving. I am currently learning Data Structures and Algorithms and Object-Oriented Programming, and I have studied MATLAB for signal analysis and simulation. My technical interests include signal processing, algorithm development, and applying programming concepts to solve real-world engineering problems. I am highly motivated to continuously learn emerging technologies in electronics and computing and aspire to build a strong career as a skilled Electronics and Communication Engineer.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <h3>B.Tech in ELECTRONICS AND COMMUNICATION (ece core)</h3>
+    <p>BANASTHALI VIDYAPITH
+        (Campus: Jaipur)</p>
+    <p><strong>Duration:</strong> 2024 – 2028</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="card skills">
+    <span>C++</span>
+    <span>Java</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>Data Structures & Algorithms</span>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+
+  <div class="card">
+    <h3>MathWorks</h3>
+    <ul>
+      <li>MATLAB Onramp</li>
+    </ul>
+    <img src="matlab.jpeg" alt="MathWorks MATLAB Certificate" width="100%" />
+  </div>
+
+  <div class="card">
+    <h3>Devtown</h3>
+    <ul>
+      <li>Linux Fundamentals: Master the linux basics</li>
+    </ul>
+    <img src="Devtown.png" alt="Devtown Certificate" width="100%" />
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Portfolio Website</h3>
+    <p>Designed and developed a responsive personal portfolio website using HTML and CSS to showcase skills, education, and certifications.</p>
+    <p><strong>Technologies:</strong> HTML, CSS</p>
+  </div>
+
+  <div class="card">
+    <h3>Basic Web Applications</h3>
+    <p>Developed small web-based applications focusing on form validation, DOM manipulation, and responsive web design.</p>
+    <p><strong>Technologies:</strong> HTML, CSS</p>
+  </div>
+
+  <div class="card">
+    <h3>Ayurvedics</h3>
+    <p>Ayurvedics is an Ayurveda-based health web application that helps users identify their body type (Vata, Pitta, Kapha) and understand related health patterns. I am currently working on this project to provide Ayurvedic lifestyle and wellness insights using modern web technologies.</p>
+    <p><strong>Technologies:</strong> HTML, CSS</p>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="card">
+    <p><strong>Fresher</strong> — Actively learning and building academic & personal projects.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="card">
+    <p><strong>Email:</strong> archigupta051@gmail.com</p>
+    <p><strong>LinkedIn:</strong> <a href="www.linkedin.com/in/archi-gupta-725b85303" target="_blank">linkedin.com/in/archi-gupta</a></p>
+  </div>
+</section>
+
+<footer>
+  <a href="mailto:archigupta051@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/archi-gupta-725b85303" target="_blank">LinkedIn</a>
+  <p>© 2025 Archi Gupta. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
